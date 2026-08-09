@@ -5,17 +5,17 @@ class Instrumento:
 
 class Violao(Instrumento):
     def tocar(self):
-        print("Violao: Plim plim!")
+        print("Violao: Plim ")
 
 
 class Bateria(Instrumento):
     def tocar(self):
-        print("Bateria: Bum tss!")
+        print("Bateria: bada bum")
 
 
 class Piano(Instrumento):
     def tocar(self):
-        print("Piano: Plin plon!")
+        print("Piano: pi pi pi")
 
 
 instrumentos = [Violao(), Bateria(), Piano()]
