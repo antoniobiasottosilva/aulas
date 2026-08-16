@@ -1,0 +1,23 @@
+### Criar um autor (POST)
+POST http://127.0.0.1:5000/autores
+Content-Type: application/json
+
+{ "nome": "Machado de Assis" }
+
+### Listar todos os autores (GET)
+GET http://127.0.0.1:5000/autores
+
+### Criar um livro para o autor 1 (POST)
+POST http://127.0.0.1:5000/livros
+Content-Type: application/json
+
+{ "titulo": "Dom Casmurro", "autor_id": 1 }
+
+### Listar livros com nome do autor (JOIN)
+GET http://127.0.0.1:5000/livros-completo
+
+### Buscar livros de um autor específico (Filtro por caminho)
+GET http://127.0.0.1:5000/autores/1/livros
+
+### Buscar livros por título (Query String com LIKE)
+GET http://127.0.0.1:5000/livros/busca?titulo=Dom
